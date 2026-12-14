@@ -5,3 +5,4 @@
 .pulumi/
 __pycache__/
 response.json
+outputs.md

@@ -2,3 +2,4 @@ encryptionsalt: v1:x/TEnO/x/GI=:v1:jAOFePsFP8tkpQTX:/sCcNNykRZgGVIyLtqEnU8kj1Z4c
 config:
   iac:github_token:
     secure: v1:V+CN10Nn1vc/EIuX:I69m/VpON4+kzunmTvFoYGIuvNQfjS03l/uoY3CdG/NI+5TtVuh7L7zZYbFDrfx0ts2jMhFY6i0=
+  iac:repo_visibility: public
