@@ -1,0 +1,7 @@
+.venv/
+.env
+.pulumi-home
+.pulumi-state
+.pulumi/
+__pycache__/
+response.json
